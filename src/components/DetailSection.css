@@ -1,0 +1,24 @@
+.detail-section {
+  margin-bottom: 2rem;
+}
+.detail-section h4 {
+  margin-bottom: 0.5rem;
+}
+.detail-section table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.detail-section th,
+.detail-section td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem;
+  text-align: left;
+}
+.detail-section th {
+  background: #f9fafb;
+  font-weight: 600;
+}
+.detail-section tr:nth-child(even) {
+  background: #f8fafc;
+}

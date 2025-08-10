@@ -1,0 +1,50 @@
+.reports-page {
+  padding: 1rem;
+  margin-left: 150px;
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.date-range {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.date-range input {
+  padding: 0.25rem 0.5rem;
+}
+.date-range button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.chart-box {
+  margin-bottom: 2rem;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+.chart-box h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.pie-wrapper {
+  max-width: 300px;
+  margin: 0 auto;
+}

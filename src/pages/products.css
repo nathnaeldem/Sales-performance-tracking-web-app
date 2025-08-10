@@ -1,0 +1,79 @@
+/* Products page styles */
+.products-page {
+  padding: 1rem;
+}
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.page-header button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.products-table th,
+.products-table td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem;
+  text-align: left;
+}
+.products-table th {
+  background: #f9fafb;
+}
+.products-table tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+/* react-modal */
+.modal {
+  background: #fff;
+  padding: 1.5rem;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 8px;
+  position: relative;
+}
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.form-grid .full {
+  grid-column: 1/ -1;
+}
+.actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+.actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.actions button:first-child {
+  background: #2563eb;
+  color: white;
+}

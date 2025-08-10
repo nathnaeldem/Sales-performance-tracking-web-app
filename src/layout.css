@@ -1,0 +1,10 @@
+/* Sidebar layout */
+.app-layout {
+  display: flex;
+}
+
+.app-content {
+  margin-left: 220px; /* width of sidebar */
+  padding: 1rem;
+  flex: 1;
+}
