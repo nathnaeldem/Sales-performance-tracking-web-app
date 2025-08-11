@@ -6,23 +6,10 @@ const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
-    const token = localStorage.getItem('token');
-    if (!token) return null;
-    try {
-      const decoded = jwtDecode(token);
-      setAuthToken(token);
-      // Ensure we have consistent user id property
-      const userData = {
-        ...decoded,
-        id: decoded.id || decoded.user_id || decoded.sub, // Try common JWT user id fields
-        token
-      };
-      return userData;
-    } catch (e) {
-      console.error('Error decoding token:', e);
-      localStorage.removeItem('token');
-      return null;
-    }
+    // Remove any existing token to force login on every page load
+    localStorage.removeItem('token');
+    setAuthToken(null);
+    return null;
   });
 
   const login = useCallback((token) => {
